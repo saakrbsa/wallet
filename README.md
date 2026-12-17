@@ -72,4 +72,4 @@ Errors include `timestamp`, `status`, `error` and `message`. Invalid input and s
 
 ## One thing I'd change
 
-For a multi-instance deployment, I'd move to PostgreSQL and record each transfer as two equal and opposite entries in an append-only ledger. That would let us audit every movement and rebuild balances from the entries.
+For a multi-instance deployment, I'd move to MySQL and record each transfer as two equal and opposite entries in an append-only ledger. That would let us audit every movement and rebuild balances from the entries.
